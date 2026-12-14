@@ -7,15 +7,15 @@ public class ReverseLetter {
         }
 
         if (input.isBlank()) {
-            throw new IllegalArgumentException("Строка пустая!");
+            return "";
         }
 
         if (input.length() == 1) {
-            throw new IllegalArgumentException("В строке один символ!");
+            return input;
         }
 
         if (!input.matches(".*\\p{L}.*")) {
-            throw new IllegalArgumentException("В строке нет букв!");
+            return input;
         }
 
         char[] inputAsChars = input.toCharArray();
